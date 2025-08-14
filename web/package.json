@@ -1,0 +1,21 @@
+{
+  "name": "web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "extract:catalogs": "node ./scripts/extract-catalogs.mjs",
+    "sync:catalogs": "node ./scripts/sync-catalogs.mjs",
+    "prepare:catalogs": "npm run extract:catalogs && npm run sync:catalogs"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

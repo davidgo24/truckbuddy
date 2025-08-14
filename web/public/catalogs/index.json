@@ -1,0 +1,28 @@
+{
+  "catalogs": [
+    {
+      "file": "all_catalogs.json",
+      "title": "all_catalogs"
+    },
+    {
+      "file": "freightliner_cascadia_2015_pgn_spn_catalog_with_notes.json",
+      "title": "freightliner_cascadia_2015_pgn_spn_catalog_with_notes"
+    },
+    {
+      "file": "freightliner_cascadia_2015_pgn_spn_catalog_with_notes.xlsx volvo_vnl_pgn_spn_catalog.xlsx peterbilt_579_pgn_spn_catalog.xlsx peterbilt_389_pgn_spn_catalog.json",
+      "title": "freightliner_cascadia_2015_pgn_spn_catalog_with_notes.xlsx volvo_vnl_pgn_spn_catalog.xlsx peterbilt_579_pgn_spn_catalog.xlsx peterbilt_389_pgn_spn_catalog"
+    },
+    {
+      "file": "peterbilt_389_pgn_spn_catalog.json",
+      "title": "peterbilt_389_pgn_spn_catalog"
+    },
+    {
+      "file": "peterbilt_579_pgn_spn_catalog.json",
+      "title": "peterbilt_579_pgn_spn_catalog"
+    },
+    {
+      "file": "volvo_vnl_pgn_spn_catalog.json",
+      "title": "volvo_vnl_pgn_spn_catalog"
+    }
+  ]
+}

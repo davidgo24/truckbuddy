@@ -1,0 +1,17 @@
+:root { --bg: #0b1020; --panel: #111931; --text: #e6e8ef; --muted: #9aa3b2; --green: #16a34a; --yellow: #f59e0b; --red: #ef4444; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; background: var(--bg); color: var(--text); }
+#app { max-width: 920px; margin: 0 auto; padding: 24px; }
+.container h1 { margin: 0 0 16px; font-size: 24px; }
+.panel { background: var(--panel); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+label { display: block; margin-bottom: 6px; color: var(--muted); font-size: 12px; }
+input, textarea { width: 100%; background: #0b1228; color: var(--text); border: 1px solid #1f2a4b; border-radius: 8px; padding: 10px 12px; font-size: 14px; margin-bottom: 10px; }
+button { background: #1e293b; color: var(--text); border: 1px solid #2b3958; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+button:hover { border-color: #3d4f77; }
+.results { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.card { border-radius: 10px; padding: 12px; background: #0b1228; border-left: 4px solid transparent; }
+.card .code { font-weight: 700; margin-bottom: 6px; }
+.card.green { border-left-color: var(--green); background: rgba(22,163,74,0.08); }
+.card.yellow { border-left-color: var(--yellow); background: rgba(245,158,11,0.08); }
+.card.red { border-left-color: var(--red); background: rgba(239,68,68,0.08); }
+.ok { color: var(--green); font-weight: 600; }
